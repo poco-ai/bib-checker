@@ -1,0 +1,64 @@
+bib_checker/parser.py
+  s_e38142fa642ae2::t_112875e0756272 322-543
+  s_e38142fa642ae2::t_28898b4bbb5d3c 319-321
+  s_e38142fa642ae2::t_4f760743953d75 544-546
+.env.example
+  s_e38142fa642ae2::t_a2aa1a3a5316ec 1-20
+.github/workflows/ci.yml
+  s_e38142fa642ae2::t_31e60fc00dc709 1-26
+.gitignore
+  s_e38142fa642ae2::t_ce1117418d140b 1-24
+LICENSE
+  s_e38142fa642ae2::t_52f3a362330ccd 1-21
+README.md
+  s_e38142fa642ae2::t_8c2e710adb18e8 1-124
+bib_checker/cache.py
+  s_e38142fa642ae2::t_0276a85b7c99aa 1-317
+bib_checker/checker.py
+  s_e38142fa642ae2::t_5ddf10d0bf5d5b 1-1467
+bib_checker/cli.py
+  s_e38142fa642ae2::t_b2c8c9c10eb82f 1-305
+bib_checker/matching.py
+  s_e38142fa642ae2::t_decc6b45956f41 1-865
+bib_checker/models.py
+  s_e38142fa642ae2::t_c9cb5cb1d0a4e4 1-258
+bib_checker/providers.py
+  s_e38142fa642ae2::t_764880caff0472 1-1314
+bib_checker/rebiber_format.py
+  s_e38142fa642ae2::t_e906932af53491 1-231
+bib_checker/rebiber_index.py
+  s_e38142fa642ae2::t_10fb891eddde47 1-253
+bib_checker/report.py
+  s_e38142fa642ae2::t_d0b97bae4a551c 1-255
+docs/TUTORIAL.md
+  s_e38142fa642ae2::t_e5c8b111efaf36 1-127
+pyproject.toml
+  s_e38142fa642ae2::t_1888ce7c06f0b1 1-58
+tests/test_checker_e2e.py
+  s_e38142fa642ae2::t_0c8b553ff69dfb 1-197
+tests/test_lint_and_format.py
+  s_e38142fa642ae2::t_d2df77c1e65a3c 1-76
+tests/test_matching.py
+  s_e38142fa642ae2::t_14f6b07672368a 1-102
+tests/test_parser.py
+  s_e38142fa642ae2::t_7294c4ad52f760 1-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "fdaa9575c274334278151f2eb2c143c15b7e06ab",
+  "prompts": {},
+  "sessions": {
+    "s_e38142fa642ae2": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "2053d1fc-e49c-4c3a-a364-3caa6cc48ee5",
+        "model": "gemini-helium-xhigh"
+      },
+      "human_author": "Qiyuan Chen <chenqiyuan1012@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_112875e0756272": 13
+  }
+}
